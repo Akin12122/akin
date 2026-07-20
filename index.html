@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VFX</title>
+  <style>
+    body {
+      font-family: 'Open Sans', Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: #1a2a6c;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+    nav {
+      background: #162447;
+      display: flex;
+      justify-content: center;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      padding: 15px 20px;
+      display: block;
+    }
+    nav a:hover {
+      background: #1f4068;
+    }
+    section {
+      padding: 40px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .services {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .service-box {
+      background: #fff;
+      padding: 20px;
+      flex: 1;
+      min-width: 250px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      border-radius: 8px;
+    }
+    footer {
+      background: #1a2a6c;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>VFX</h1>
+    <p>Where vision meets execution</p>
+  </header>
+
+  <nav>
+    <a href="#about">About Us</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>At VFX, we specialize in delivering high‑quality services designed to meet the unique needs of our clients. With a commitment to excellence, reliability, and innovation, we provide solutions that help businesses and individuals achieve their goals with confidence.
+
+Our team of skilled professionals brings years of expertise across diverse service areas, ensuring that every project is handled with precision and care. Whether it’s customer solutions, we pride ourselves on offering personalized strategies that drive measurable results.
+
+We believe in building long‑term partnerships based on trust, transparency, and value. By combining industry knowledge with a client‑focused approach,VFX continues to set the standard for professional service delivery.
+
+Your success is our service.</p>
+  </section>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="service-box">
+        <h3>Service One</h3>
+        <p>At VFXwe believe exceptional service is the foundation of lasting relationships. Our customer care team is committed to providing prompt, reliable, and personalized support for every client.
+
+Whether you need assistance, have questions, or require tailored solutions, we ensure that every interaction reflects our values of professionalism, respect, and transparency. With a focus on clear communication and timely responses, we strive to make your experience seamless and stress‑free.
+
+Your trust matters to us — and we’re here to support you every step of the way.</p>
+      </div>
+      <div class="service-box">
+        <h3>Service Two</h3>
+        <p>We know your time is valuable. That’s why VFX provides fast, efficient, and reliable customer support. From answering questions to solving challenges, our team ensures you get the right solution — every time.</p>
+      </div>
+      <div class="service-box">
+        <h3>Service Three</h3>
+        <p>Always Here to Help  
+Whether by phone, email, or live chat,VFX makes customer care simple and accessible. Our team is available to provide timely assistance, ensuring your experience with us is smooth and stress‑free.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+  <form id="contact-form">
+    <label for="name">Full Name</label>
+    <input type="text" id="name" name="user_name" required>
+
+    <label for="email">Email Address</label>
+    <input type="email" id="email" name="user_email" required>
+
+    <label for="message">Your Message</label>
+    <textarea id="message" name="message" rows="5" required></textarea>
+
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<!-- EmailJS Script -->
+<script src="https://cdn.emailjs.com/sdk/3.2/email.min.js"></script>
+<script>
+  (function(){
+    emailjs.init("3Vj863j_shmPWJQhC"); // replace with your EmailJS public key
+  })();
+
+  document.getElementById("contact-form").addEventListener("submit", function(event) {
+    event.preventDefault();
+    emailjs.sendForm("service_ao6zqkl", template_l7f1eir", this)
+      .then(function() {
+        alert("Message sent successfully!");
+      }, function(error) {
+        alert("Failed to send message: " + JSON.stringify(error));
+      });
+  });
+</script>
+
+    <p>Email: Michelle17824821@outlook.com</p>
+    <p>Phone: +916009902227</p>
+    <p>Location: Karnataka, India</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 VFX. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
